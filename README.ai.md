@@ -358,3 +358,9 @@ slug: are-we-prepared-for-the-new-reality-of-cybersecurity
 topics: cybersecurity, cyber-security, artificial-intelligence, AI, AI-agents, cyber-threats, threat-landscape, attack-automation, social-engineering, security-awareness, cyber-resilience, incident-response, software-supply-chain, MCP, identity, authorization, access-control, security-governance, shared-responsibility, continuous-learning, risk-management, defense-strategies
 thesis: AI is lowering the cost and technical barriers of cyberattacks, requiring cybersecurity to become a shared responsibility embedded in personal and organizational decisions, continuous training, AI-agent governance, adaptive defense, supply-chain resilience, and collaboration between security specialists and technology users.
 source: 60-are-we-prepared-for-the-new-reality-of-cybersecurity/README.ai.md
+
+W061
+slug: the-omission-of-the-good
+topics: ethics, morality, Christian-values, integrity, responsibility, leadership, power, politics, wealth, corruption, social-impact, common-good, moral-perfectionism, entrepreneurship, institutional-governance, decision-making, accountability, human-fallibility, parable-of-the-talents
+thesis: the withdrawal of honest and well-intentioned people from positions of influence allows those with fewer ethical constraints to dominate institutions, resources, and decision-making. Integrity requires participating in imperfect environments without compromising fundamental principles, managing wealth and influence as responsibilities rather than possessions, and accepting human fallibility while maintaining accountability, competence, and a commitment to correcting mistakes. Social transformation requires good people to actively occupy positions of power rather than abandoning them out of fear of moral contamination.
+source: 61-the-omission-of-the-good/README.ai.md
