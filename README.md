@@ -67,6 +67,7 @@ A collection of my writings on technology, software engineering, software archit
 58. [The Architectural Dilemma of MCP](./58-the-architectural-dilemma-of-mcp/README.md)
 59. [Project-Ideas: a catalog of ideas for games, businesses, and nonprofit projects](./59-project-ideas-a-catalog-of-ideas-for-games-businesses-and-nonprofit-projects/README.md)
 60. [Are We Prepared for the New Reality of Cybersecurity?](./60-are-we-prepared-for-the-new-reality-of-cybersecurity/README.md)
+61. [The Omission of the Good](./61-the-omission-of-the-good/README.md)
 
 ## Languages
 
