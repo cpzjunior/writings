@@ -67,6 +67,7 @@ Una raccolta dei miei scritti su tecnologia, ingegneria del software, architettu
 58. [Il dilemma architetturale dell'MCP](./58-the-architectural-dilemma-of-mcp/README.it.md)
 59. [Project-Ideas: un catalogo di idee per giochi, imprese e progetti senza scopo di lucro](./59-project-ideas-a-catalog-of-ideas-for-games-businesses-and-nonprofit-projects/README.it.md)
 60. [Siamo pronti per la nuova realtà della cybersicurezza?](./60-are-we-prepared-for-the-new-reality-of-cybersecurity/README.it.md)
+61. [L'omissione delle persone perbene](./61-the-omission-of-the-good/README.it.md)
 
 ## Lingue
 
