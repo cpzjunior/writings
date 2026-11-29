@@ -68,6 +68,7 @@ Uma coleção dos meus escritos sobre tecnologia, engenharia de software, arquit
 59. [Project-Ideas: um catálogo de ideias para jogos, negócios e projetos sem fins lucrativos](./59-project-ideas-a-catalog-of-ideas-for-games-businesses-and-nonprofit-projects/README.pt-BR.md)
 60. [Estamos preparados para a nova realidade da segurança cibernética?](./60-are-we-prepared-for-the-new-reality-of-cybersecurity/README.pt-BR.md)
 61. [A omissão dos bons](./61-the-omission-of-the-good/README.pt-BR.md)
+62. [Não crie agentes, crie Skills. E organize-as por domínios.](./62-dont-build-agents-build-skills-instead-and-organize-them-by-domains/README.pt-BR.md)
 
 ## Idiomas
 
