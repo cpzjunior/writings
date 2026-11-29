@@ -68,6 +68,7 @@ Una raccolta dei miei scritti su tecnologia, ingegneria del software, architettu
 59. [Project-Ideas: un catalogo di idee per giochi, imprese e progetti senza scopo di lucro](./59-project-ideas-a-catalog-of-ideas-for-games-businesses-and-nonprofit-projects/README.it.md)
 60. [Siamo pronti per la nuova realtà della cybersicurezza?](./60-are-we-prepared-for-the-new-reality-of-cybersecurity/README.it.md)
 61. [L'omissione delle persone perbene](./61-the-omission-of-the-good/README.it.md)
+62. [Non creare agenti, crea Skills. E organizzale per domini](./62-dont-build-agents-build-skills-instead-and-organize-them-by-domains/README.it.md)
 
 ## Lingue
 
