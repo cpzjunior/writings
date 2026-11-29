@@ -68,6 +68,7 @@ A collection of my writings on technology, software engineering, software archit
 59. [Project-Ideas: a catalog of ideas for games, businesses, and nonprofit projects](./59-project-ideas-a-catalog-of-ideas-for-games-businesses-and-nonprofit-projects/README.md)
 60. [Are We Prepared for the New Reality of Cybersecurity?](./60-are-we-prepared-for-the-new-reality-of-cybersecurity/README.md)
 61. [The Omission of the Good](./61-the-omission-of-the-good/README.md)
+62. [Don't Build Agents, Build Skills Instead. And Organize Them by Domains.](./62-dont-build-agents-build-skills-instead-and-organize-them-by-domains/README.md)
 
 ## Languages
 
