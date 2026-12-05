@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # What if the metaverse asked the right question, but looked for the answer in the wrong direction?
 
 _A speculation about augmented reality, HUDs, contextual agents, and the future of computing interfaces_

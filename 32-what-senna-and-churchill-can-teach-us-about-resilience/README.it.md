@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Cosa possono insegnarci Senna e Churchill sulla resilienza
 
 _La resilienza non consiste nel non arrendersi mai, ma nell'adattarsi alle avversità senza perdere di vista ciò che conta._

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Perché i sistemi legacy raramente muoiono
 
 _I sistemi legacy non portano con sé soltanto codice vecchio. Portano con sé decenni di conoscenze che forse le aziende non sono più in grado di ricostruire._

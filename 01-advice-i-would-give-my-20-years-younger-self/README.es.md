@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Consejos que le daría a mi yo de hace 20 años
 
 _Si pudiera hablar con la versión más joven de mí mismo, ¿qué mensaje le transmitiría?_

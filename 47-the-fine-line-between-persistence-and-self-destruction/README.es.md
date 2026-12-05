@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # La línea tenue entre persistencia y autodestrucción
 
 _Sobre decisiones difíciles, feedback, límites y el momento en que persistir deja de tener sentido._

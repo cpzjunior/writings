@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Innovative Mechanics and Their Importance to the Game Industry
 
 _Perhaps the future of video games does not lie in larger worlds, but in new ways of interacting with them_

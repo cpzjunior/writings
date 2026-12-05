@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Reclutamiento inteligente: conectando talentos y oportunidades
 
 _Cómo la inteligencia artificial puede transformar procesos de selección aislados en una operación continua de identificación, relacionamiento y gestión de talentos._

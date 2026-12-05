@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # The World Is Bigger Than the Story
 
 _What Harry Potter, Tolkien, Star Wars, and RPGs teach us about expanding fictional universes_

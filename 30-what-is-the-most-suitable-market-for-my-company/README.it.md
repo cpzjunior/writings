@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Qual è il mercato più adatto alla mia azienda?
 
 _Una panoramica dei mercati, degli ecosistemi e delle condizioni per fare impresa in Brasile e all'estero._

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # E se o futuro do software empresarial não for o Micro-SaaS, mas o Business Cloud Workspace?
 
 _Da especialização das aplicações a uma plataforma que absorva software, agentes, conhecimento e relações de negócio_

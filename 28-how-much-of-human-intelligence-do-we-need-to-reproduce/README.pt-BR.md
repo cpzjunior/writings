@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Quanto da inteligência humana precisamos reproduzir?
 
 _Uma reflexão de um arquiteto de soluções sobre complexidade, abstração e inteligência artificial geral._

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Sua ideia é boa ou você só está apaixonado por ela?
 
 _O erro mais perigoso não é defender uma ideia ruim. É construir um sistema mental em que qualquer evidência possa ser interpretada como confirmação de uma ideia que já decidimos ser boa._

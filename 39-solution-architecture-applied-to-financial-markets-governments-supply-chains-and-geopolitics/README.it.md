@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Architettura delle soluzioni applicata ai mercati finanziari, ai governi, alle catene di approvvigionamento e alla geopolitica
 
 _Una prospettiva architetturale su autorità, fiducia, dipendenze, interfacce e modalità di guasto nei sistemi complessi_

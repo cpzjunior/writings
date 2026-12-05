@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Los juegos no necesitan una Netflix, necesitan una AWS
 
 _Si el error fundamental de los servicios de juegos por suscripción fuera tratar el catálogo de juegos como el producto, cuando el verdadero producto que el usuario quiere alquilar es capacidad computacional?_

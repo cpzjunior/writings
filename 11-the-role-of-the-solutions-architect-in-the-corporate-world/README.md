@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # The role of the solutions architect in the corporate world
 
 _A good solutions architect is like a defensive midfielder: not necessarily the one who gets the most attention, but the one who keeps the team functioning._

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # El Mundo es más grande que la historia
 
 _Lo que Harry Potter, Tolkien, Star Wars y los RPG enseñan sobre la expansión de universos ficticios_

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Rede Colaborativa de Emergência Cibernética e Resposta a Incidentes
 
 _Uma proposta de colaboração entre instituições para transformar a resposta a incidentes cibernéticos: de horas para segundos._

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Por qué los sistemas heredados rara vez mueren
 
 _Un sistema heredado no carga solamente código antiguo. Carga décadas de conocimiento que quizá las empresas ya no sean capaces de reconstruir._

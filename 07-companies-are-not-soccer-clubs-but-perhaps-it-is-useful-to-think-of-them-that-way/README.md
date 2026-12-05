@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Companies Are Not Soccer Clubs, but Perhaps It Is Useful to Think of Them That Way
 
 _In a country that breathes soccer, perhaps looking at companies as clubs can help us see culture, strategy, talent, training, and management from another angle._

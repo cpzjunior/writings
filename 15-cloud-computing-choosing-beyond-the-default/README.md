@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Cloud Computing: choosing beyond the default
 
 _A map of the main clouds, their strengths, equivalents, and the trade-offs between simplicity, portability, cost, and resilience._

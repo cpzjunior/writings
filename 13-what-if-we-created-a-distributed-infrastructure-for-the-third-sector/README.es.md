@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # ¿Y si creamos una infraestructura distribuida para el tercer sector?
 
 _Existen informaciones cuyo valor social aumenta con su circulación, y no con su exclusividad._

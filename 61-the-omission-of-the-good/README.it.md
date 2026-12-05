@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # L'omissione delle persone perbene
 
 _Non possiamo permettere che la paura di contaminarci con il mondo ci porti ad abbandonare la responsabilità di trasformarlo._

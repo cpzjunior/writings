@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Non creare agenti, crea Skills. E organizzale per domini.
 
 _Una proposta di architettura per organizzare, scoprire e comporre Agent Skills in ambienti aziendali._

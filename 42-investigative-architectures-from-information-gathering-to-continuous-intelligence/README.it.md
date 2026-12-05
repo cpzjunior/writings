@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Architetture Investigative: dalla raccolta di informazioni all’intelligence continua
 
 _Un’architettura orientata all’IA per indagare domande di business, apprendere dal contesto e monitorare continuamente ciò che può modificare una decisione._

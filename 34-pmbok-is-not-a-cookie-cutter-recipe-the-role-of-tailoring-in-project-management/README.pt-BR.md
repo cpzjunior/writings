@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # PMBOK não é receita de bolo: o papel do tailoring na gestão de projetos
 
 _Assim como arquitetura de software é uma resposta a requisitos e restrições, gestão também precisa ser desenhada para o contexto._

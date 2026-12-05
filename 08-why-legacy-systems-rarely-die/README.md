@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Why Legacy Systems Rarely Die
 
 _Legacy systems do not carry only old code. They carry decades of knowledge that companies may no longer be capable of reconstructing._

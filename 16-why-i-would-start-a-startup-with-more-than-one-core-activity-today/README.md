@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Why I Would Start a Startup With More Than One Core Activity Today
 
 _Diversifying businesses can be an innovation strategy, not just a way to reduce risks._

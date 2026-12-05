@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Do You Know How Much You Should Charge, or Did You Just Pick a Number?
 
 _Pricing means deciding how much value to capture today, knowing that the market may change tomorrow._

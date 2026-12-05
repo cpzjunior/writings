@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Estamos preparados para a nova realidade da segurança cibernética?
 
 _A evolução da inteligência artificial está mudando as regras do jogo. Precisamos rever como aprendemos, discutimos e nos preparamos para enfrentar ameaças digitais._

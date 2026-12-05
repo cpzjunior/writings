@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # ¿Y si cada gestor público tuviera asesores de IA?
 
 _Una propuesta de experimento sobre el uso de inteligencia artificial para apoyar la participación, el análisis y la formulación de políticas públicas._

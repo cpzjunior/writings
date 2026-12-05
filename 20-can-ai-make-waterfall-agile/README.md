@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Can AI Make Waterfall Agile?
 
 _If AI makes code cheaper to produce, can it also reduce the cost that has historically separated waterfall from Agile?_

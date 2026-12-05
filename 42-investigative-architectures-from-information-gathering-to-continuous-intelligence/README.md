@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Investigative Architectures: from information gathering to continuous intelligence
 
 _An AI-oriented architecture for investigating business questions, learning from context, and continuously tracking what may change a decision._

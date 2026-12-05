@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Il ruolo dell'architetto di soluzioni nel mondo aziendale
 
 _Un buon architetto di soluzioni è come un mediano davanti alla difesa: non è necessariamente colui che appare di più, ma è colui che mantiene la squadra funzionante._

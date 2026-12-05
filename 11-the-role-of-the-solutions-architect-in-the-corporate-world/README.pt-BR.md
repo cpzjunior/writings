@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # O papel do arquiteto de soluções no mundo corporativo
 
 _Um bom arquiteto de soluções é como um primeiro-volante: não é necessariamente quem aparece mais, mas é quem mantém o time funcionando._

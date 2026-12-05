@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Capital Social: O ativo que existe antes da empresa
 
 _Como relações, reputação e acesso a círculos sociais influenciam a construção e o crescimento de um negócio._

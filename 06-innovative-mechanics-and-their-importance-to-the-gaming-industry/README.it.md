@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Meccaniche innovative e la loro importanza per l’industria dei videogiochi
 
 _Forse il futuro dei videogiochi non sta in mondi più grandi, ma in nuovi modi di interagire con essi_

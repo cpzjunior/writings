@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # E se ogni gestore pubblico avesse consulenti di IA?
 
 _Una proposta di esperimento sull'uso dell'intelligenza artificiale a supporto della partecipazione, dell'analisi e della formulazione delle politiche pubbliche._

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Por qué hoy abriría una startup con más de una actividad principal
 
 _Diversificar negocios puede ser una estrategia de innovación, y no solo una forma de reducir riesgos._

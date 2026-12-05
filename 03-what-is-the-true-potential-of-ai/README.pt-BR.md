@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Qual o verdadeiro potencial da IA?
 
 _A grande transformação da IA talvez não esteja em substituir aquilo que já fazemos, mas em introduzir uma nova camada de decisão dentro dos sistemas e processos que construímos._

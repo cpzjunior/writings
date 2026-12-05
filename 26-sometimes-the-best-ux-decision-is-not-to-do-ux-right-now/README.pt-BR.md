@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Às vezes, a melhor decisão de UX é não fazer UX neste momento
 
 _O investimento em experiência do usuário deve ser proporcional à maturidade do produto, às incertezas do negócio e aos riscos envolvidos em cada decisão._

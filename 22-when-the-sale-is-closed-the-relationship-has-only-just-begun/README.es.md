@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Cuando la venta se concreta, la relación apenas comienza
 
 _Por qué entender aquello que se vende, alinear expectativas y acompañar al cliente después del cierre es tan importante como cerrar el negocio._

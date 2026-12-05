@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Quando a venda se concretiza, o relacionamento apenas começa
 
 _Por que entender aquilo que se vende, alinhar expectativas e acompanhar o cliente depois do fechamento é tão importante quanto fechar o negócio._

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Prima di togliere un'idea dalla carta, bisogna mettercela
 
 _Un canvas e i framework aiutano a pensare a parti di un problema. La sfida è collegarli in una metodologia capace di trasformare un'idea in un'iniziativa che possa essere compresa ed eseguita._

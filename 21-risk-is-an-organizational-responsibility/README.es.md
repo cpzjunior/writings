@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # El riesgo es una responsabilidad organizacional
 
 _Por qué el riesgo no es responsabilidad de un área, sino una dimensión de toda decisión organizacional_

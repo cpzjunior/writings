@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Service as a Service: When Services Become Consumable Capabilities
 
 _If we have learned to consume infrastructure, platforms, and software as a service, why do we still treat so many services as isolated deliverables?_

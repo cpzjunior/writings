@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Beyond Generalist Agents: An AI Micro-Agent Architecture
 
 _Specialization of cognitive responsibilities, selective contexts, and dynamic agent composition._

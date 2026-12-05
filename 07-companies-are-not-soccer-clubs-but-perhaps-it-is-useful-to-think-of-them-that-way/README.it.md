@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Le aziende non sono squadre di calcio, ma forse può essere utile pensarle in questo modo
 
 _In un Paese che vive di calcio, forse guardare alle aziende come a dei club ci aiuta a vedere cultura, strategia, talento, formazione e gestione da un'altra prospettiva._

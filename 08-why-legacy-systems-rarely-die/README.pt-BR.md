@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Por que sistemas legados raramente morrem
 
 _Sistemas legados não carregam apenas código antigo. Eles carregam décadas de conhecimento que talvez as empresas já não sejam capazes de reconstruir._

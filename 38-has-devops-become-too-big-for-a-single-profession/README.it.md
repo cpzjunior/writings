@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # È diventato DevOps troppo grande per un'unica professione?
 
 _Se Security può essere suddivisa in specializzazioni, perché DevOps deve ancora rientrare in un'unica professione?_

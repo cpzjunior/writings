@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Por que sistemas modernos estão ficando mais fáceis de construir e mais difíceis de projetar?
 
 _Abstrações de cloud, o paradoxo da escolha e a inteligência artificial estão mudando a natureza da arquitetura de soluções mais rápido do que conseguimos nos adaptar._

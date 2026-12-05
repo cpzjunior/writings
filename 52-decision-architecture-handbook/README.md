@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Decision Architecture Handbook
 
 _A structured approach to understanding contexts, establishing objectives, assessing risks and consequences, and evolving decisions across different scenarios._

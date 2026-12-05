@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Solution Architecture Applied to Financial Markets, Governments, Supply Chains, and Geopolitics
 
 _A perspective on architecture focused on authority, trust, dependencies, interfaces, and failures in complex systems_

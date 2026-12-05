@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # ¿Y si utilizamos una arquitectura modular distribuida en lugar del monolito modular?
 
 _Una idea de arquitectura para startups en etapa inicial que necesitan crecer sin pagar desproporcionadamente por infraestructura o por la complejidad de los microservicios._

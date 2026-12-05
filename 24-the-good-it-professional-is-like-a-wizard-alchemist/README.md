@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # The Good IT Professional Is Like a Wizard-Alchemist
 
 _Working with technology requires knowing how to apply what has already been established, reuse experiences, and produce new knowledge._

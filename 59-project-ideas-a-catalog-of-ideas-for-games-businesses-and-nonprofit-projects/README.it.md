@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Project-Ideas: un catalogo di idee per giochi, imprese e progetti senza scopo di lucro
 
 _Concetti di giochi, meccaniche, opportunità di business e iniziative senza scopo di lucro raccolti nel corso degli anni e resi disponibili per consultazione, ispirazione e collaborazione._

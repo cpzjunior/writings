@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Qual è il vero potenziale dell’IA?
 
 _La grande trasformazione dell’IA potrebbe non consistere nel sostituire ciò che già facciamo, ma nell’introdurre un nuovo livello decisionale all’interno dei sistemi e dei processi che costruiamo._

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # L'ingegneria della comunicazione organizzativa
 
 _Come controllare il flusso di informazioni, ridurre le asimmetrie di conoscenza e avvicinare le decisioni alla realtà operativa_

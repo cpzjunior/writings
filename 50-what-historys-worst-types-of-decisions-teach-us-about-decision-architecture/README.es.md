@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Lo que los peores tipos de decisión de la historia nos enseñan sobre arquitectura de decisiones
 
 _Sobre lo que los errores de imperios, gobiernos y empresas revelan acerca de estrategia, gestión y toma de decisiones_

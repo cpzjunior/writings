@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Il buon professionista IT è come un mago-alchimista
 
 _Lavorare con la tecnologia richiede saper applicare ciò che è già stato consolidato, riutilizzare le esperienze e produrre nuova conoscenza._

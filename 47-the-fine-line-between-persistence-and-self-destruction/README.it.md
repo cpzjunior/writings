@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Il sottile confine tra perseveranza e autodistruzione
 
 _Sulle decisioni difficili, il feedback, i limiti e il momento in cui perseverare smette di avere senso._

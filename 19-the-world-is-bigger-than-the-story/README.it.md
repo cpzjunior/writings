@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Il Mondo è più grande della Storia
 
 _Cosa insegnano Harry Potter, Tolkien, Star Wars e i giochi di ruolo sull'espansione degli universi narrativi_

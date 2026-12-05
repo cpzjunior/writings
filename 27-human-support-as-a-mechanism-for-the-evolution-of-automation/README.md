@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Human Support as a Mechanism for the Evolution of Automation
 
 _How to combine artificial intelligence, human-centered support, and feedback to build support that is more efficient, scalable, and capable of learning from its own customers._

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # PMBOK is not a cookie-cutter recipe: the role of tailoring in project management
 
 _Just as software architecture is a response to requirements and constraints, management also needs to be designed for the context._

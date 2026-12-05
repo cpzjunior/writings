@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Gestão é a arte de ser otimista e pessimista ao mesmo tempo
 
 _A arte de pensar no melhor e se preparar para o pior simultaneamente._

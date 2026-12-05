@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Além dos Agentes Generalistas: Uma Arquitetura de Micro-Agentes de IA
 
 _Especialização de responsabilidades cognitivas, contextos seletivos e composição dinâmica de agentes._

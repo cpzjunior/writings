@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Sometimes, the Best UX Decision Is Not to Do UX Right Now
 
 _The investment in user experience should be proportional to the product's maturity, the uncertainties of the business, and the risks involved in each decision._

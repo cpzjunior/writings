@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Gestire è l'arte di essere ottimisti e pessimisti allo stesso tempo
 
 _L'arte di pensare al meglio e prepararsi al peggio simultaneamente._

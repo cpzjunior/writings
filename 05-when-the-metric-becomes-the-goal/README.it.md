@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Quando la metrica diventa l'obiettivo
 
 _Perché i social network marciscono e cosa questo rivela sulla nostra ossessione per ottimizzare tutto_

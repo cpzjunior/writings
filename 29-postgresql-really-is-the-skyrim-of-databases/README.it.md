@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # PostgreSQL è davvero lo Skyrim dei database
 
 _Un prodotto completo di per sé, ma con una comunità capace di trasformarlo in qualcosa che i suoi stessi creatori forse non avrebbero mai potuto costruire da soli._

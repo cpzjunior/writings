@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Are We Prepared for the New Reality of Cybersecurity?
 
 _The evolution of artificial intelligence is changing the rules of the game. We need to rethink how we learn, discuss, and prepare to face digital threats._

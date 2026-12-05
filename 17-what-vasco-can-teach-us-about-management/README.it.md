@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Cosa può insegnarci il Vasco sulla gestione
 
 _Cultura, leadership e i rischi di costruire organizzazioni che dipendono più dalle persone che dalle istituzioni_

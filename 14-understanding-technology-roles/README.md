@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Understanding Technology Roles
 
 _Technology roles are not distinguished by how much technology each professional knows, but by the type of decision they need to make and the level of responsibility they have for the results._

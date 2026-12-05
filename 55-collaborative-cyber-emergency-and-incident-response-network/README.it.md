@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Rete Collaborativa di Emergenza Informatica e Risposta agli Incidenti
 
 _Un'iniziativa di collaborazione tra istituzioni per trasformare la risposta agli incidenti informatici: da ore a secondi._

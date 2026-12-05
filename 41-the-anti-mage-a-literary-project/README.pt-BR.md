@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # O Anti-Mago: Um Projeto Literário
 
 _Quem vigia aqueles que têm o poder de governar toda a sociedade, e o que acontece quando alguém recebe poder suficiente para julgá-los sem sofrer consequências?_

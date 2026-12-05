@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Computación en la nube: eligiendo más allá del default
 
 _Un mapa de las principales clouds, sus puntos fuertes, equivalencias y los trade-offs entre simplicidad, portabilidad, costo y resiliencia._

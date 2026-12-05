@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # ¿Y si el metaverso hubiera hecho la pregunta correcta, pero hubiera buscado la respuesta en la dirección equivocada?
 
 _Una especulación sobre realidad aumentada, HUDs, agentes contextuales y el futuro de las interfaces computacionales_

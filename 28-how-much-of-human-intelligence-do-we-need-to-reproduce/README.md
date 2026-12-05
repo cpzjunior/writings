@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # How Much of Human Intelligence Do We Need to Reproduce?
 
 _A reflection by a solutions architect on complexity, abstraction, and artificial general intelligence._

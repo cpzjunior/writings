@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Before Taking an Idea Off the Ground, You Need to Put It on Paper
 
 _Canvas and frameworks help us think through parts of a problem. The challenge is connecting them into a methodology capable of turning an idea into an initiative that can be understood and executed._

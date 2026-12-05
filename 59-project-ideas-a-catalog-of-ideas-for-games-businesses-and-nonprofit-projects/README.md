@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Project-Ideas: a catalog of ideas for games, businesses, and nonprofit projects
 
 _Concepts for games, mechanics, business opportunities, and nonprofit initiatives collected over the years and made available for reference, inspiration, and collaboration._

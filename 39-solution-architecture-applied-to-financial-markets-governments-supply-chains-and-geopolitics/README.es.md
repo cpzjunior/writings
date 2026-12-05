@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Arquitectura de soluciones aplicada a mercados financieros, gobiernos, cadenas de suministro y geopolítica
 
 _Una perspectiva de arquitectura sobre autoridad, confianza, dependencias, interfaces y fallos en sistemas complejos_

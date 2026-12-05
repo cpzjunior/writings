@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Entendiendo los puestos de Tecnología
 
 _Un buen arquitecto de soluciones es como un mediocentro defensivo: no necesariamente es quien más aparece, pero es quien mantiene al equipo funcionando._

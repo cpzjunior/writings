@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Fundamentos de la arquitectura patrimonial: diseñando el patrimonio como un sistema
 
 _Una perspectiva de arquitectura de soluciones sobre requisitos, componentes, riesgo, seguridad, redundancia y resiliencia patrimonial_

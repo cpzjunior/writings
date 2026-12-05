@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Capitale sociale: l’attivo che esiste prima dell’impresa
 
 _Come le relazioni, la reputazione e l’accesso ai circoli sociali influenzano la costruzione e la crescita di un’impresa._

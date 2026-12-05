@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # El soporte humano como mecanismo de evolución de la automatización
 
 _Como combinar inteligencia artificial, atención humanizada y feedback para construir un soporte más eficiente, escalable y capaz de aprender de sus propios clientes._

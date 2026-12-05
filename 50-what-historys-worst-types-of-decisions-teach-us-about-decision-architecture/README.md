@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # What History’s Worst Types of Decisions Teach Us About Decision Architecture
 
 _What the mistakes of empires, governments, and companies reveal about strategy, management, and decision-making_

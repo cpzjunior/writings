@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Entendendo as cadeiras de Tecnologia
 
 _Os cargos de tecnologia não se distinguem pelo quanto de tecnologia cada profissional conhece, mas pelo tipo de decisão que precisa tomar e pelo nível de responsabilidade sobre os resultados._

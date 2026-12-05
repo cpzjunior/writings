@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Pessoas, incentivos e cultura como mecanismos de execução da estratégia
 
 _Como partnership, People e cultura transformam estratégia em comportamento._

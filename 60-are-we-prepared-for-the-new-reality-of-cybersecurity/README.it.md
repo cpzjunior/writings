@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Siamo pronti per la nuova realtà della cybersicurezza?
 
 _L'evoluzione dell'intelligenza artificiale sta cambiando le regole del gioco. Dobbiamo rivedere il modo in cui apprendiamo, discutiamo e ci prepariamo ad affrontare le minacce digitali._

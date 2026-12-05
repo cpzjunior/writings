@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Por qué sigo creyendo en Bitcoin, a pesar de un 2026 tan difícil
 
 _Existe una diferencia fundamental entre estar decepcionado con el desempeño de una inversión y dejar de creer en la tesis que te llevó a invertir en ella_

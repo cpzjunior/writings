@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Cuando la métrica se convierte en el objetivo
 
 _Por qué las redes sociales se corrompen y qué revela esto sobre nuestra obsesión por optimizarlo todo_

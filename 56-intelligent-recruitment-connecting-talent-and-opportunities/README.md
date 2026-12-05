@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Intelligent Recruitment: Connecting Talent and Opportunities
 
 _How artificial intelligence can transform isolated recruitment processes into a continuous operation for identifying, engaging with, and managing talent._

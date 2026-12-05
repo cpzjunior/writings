@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Lo que el Vasco puede enseñarnos sobre gestión
 
 _Cultura, liderazgo y los riesgos de construir organizaciones que dependen más de personas que de instituciones_

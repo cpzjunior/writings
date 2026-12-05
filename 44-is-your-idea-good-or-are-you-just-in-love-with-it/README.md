@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Is Your Idea Good, or Are You Just in Love with It?
 
 _The most dangerous mistake is not defending a bad idea. It is building a mental system in which any evidence can be interpreted as confirmation of an idea we have already decided is good._

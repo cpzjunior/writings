@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Why Are Modern Systems Getting Easier to Build and Harder to Design?
 
 _Cloud abstractions, the paradox of choice, and artificial intelligence are changing the nature of solution architecture faster than we can adapt._

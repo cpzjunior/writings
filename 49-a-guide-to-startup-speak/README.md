@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # A Guide to Startup Speak
 
 _A practical guide to the main terms in the startup ecosystem, with definitions, concrete examples, and related terms, organized by levels of complexity._

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Comprendere le posizioni nel settore tecnologico
 
 _Le posizioni nel settore tecnologico non si distinguono in base alla quantità di tecnologia che ogni professionista conosce, ma in base al tipo di decisioni che deve prendere e al livello di responsabilità sui risultati._

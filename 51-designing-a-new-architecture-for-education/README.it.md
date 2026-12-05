@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Disegnare una Nuova Architettura per l’Educazione
 
 _Una visione dell’educazione che combina sviluppo individuale, mentoring, collaborazione e protezione in una società in trasformazione._

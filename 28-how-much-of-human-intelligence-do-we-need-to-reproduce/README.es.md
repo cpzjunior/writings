@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # ¿Cuánta inteligencia humana necesitamos reproducir?
 
 _Una reflexión de un arquitecto de soluciones sobre complejidad, abstracción e inteligencia artificial general._

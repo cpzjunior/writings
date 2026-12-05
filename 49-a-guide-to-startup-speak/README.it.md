@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Guida allo Startupese
 
 _Una guida pratica sui principali termini dell’ecosistema delle startup, con definizioni, esempi concreti e termini correlati, organizzata per livelli di complessità._

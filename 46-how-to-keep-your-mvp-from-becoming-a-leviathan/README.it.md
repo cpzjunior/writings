@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Come impedire che il tuo MVP diventi un Leviatano
 
 _Tra la complessità che anticipa il futuro e la semplicità che impedisce l'apprendimento._

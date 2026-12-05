@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Antes de sacar una idea del papel, es necesario ponerla en él
 
 _El Canvas y los frameworks ayudan a pensar partes de un problema. El desafío es conectarlos en una metodología capaz de transformar una idea en una iniciativa que pueda ser comprendida y ejecutada._

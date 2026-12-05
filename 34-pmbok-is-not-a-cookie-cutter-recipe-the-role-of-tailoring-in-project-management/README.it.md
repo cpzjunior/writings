@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Il PMBOK non è una ricetta: il ruolo del tailoring nella gestione dei progetti
 
 _Così come l’architettura software è una risposta a requisiti e vincoli, anche la gestione deve essere progettata in funzione del contesto._

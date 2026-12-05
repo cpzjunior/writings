@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # What Is the True Potential of AI?
 
 _The great transformation brought by AI may not lie in replacing what we already do, but in introducing a new layer of decision-making into the systems and processes we build._

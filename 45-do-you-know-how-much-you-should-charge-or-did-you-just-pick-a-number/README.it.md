@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Sai quanto dovresti far pagare o hai semplicemente scelto un numero?
 
 _Dare un prezzo significa decidere quanto valore catturare oggi, sapendo che il mercato potrebbe cambiare domani._

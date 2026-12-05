@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Service as a Service: cuando los servicios se convierten en capacidades consumibles
 
 _Si aprendimos a consumir infraestructura, plataformas y software como servicio, ¿por qué seguimos tratando tantos servicios como entregas aisladas?_

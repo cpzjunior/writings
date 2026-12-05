@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Eu preciso mesmo de investimento externo?
 
 _Bootstrapping, capital externo e o custo de construir uma empresa que talvez eu não queira administrar._

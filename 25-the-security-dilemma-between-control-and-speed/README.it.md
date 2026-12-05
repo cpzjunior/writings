@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Il dilemma della Security: tra controllo e velocità
 
 _La sfida di integrare la Security nell'ingegneria senza trasformare la protezione in burocrazia._

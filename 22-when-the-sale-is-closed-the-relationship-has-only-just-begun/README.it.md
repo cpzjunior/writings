@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Quando la vendita si concretizza, la relazione è appena iniziata
 
 _Perché comprendere ciò che si vende, allineare le aspettative e seguire il cliente dopo la chiusura è tanto importante quanto concludere l'affare._

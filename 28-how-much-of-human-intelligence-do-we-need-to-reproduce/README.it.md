@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Quanta intelligenza umana dobbiamo riprodurre?
 
 _Una riflessione di un architetto di soluzioni sulla complessità, sull'astrazione e sull'intelligenza artificiale generale._

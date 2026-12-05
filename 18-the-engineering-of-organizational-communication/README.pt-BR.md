@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # A Engenharia da Comunicação Organizacional
 
 _Como controlar o fluxo de informação, reduzir assimetrias de conhecimento e aproximar decisões da realidade operacional_

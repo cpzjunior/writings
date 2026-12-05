@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Service as a Service: quando i servizi diventano capacità fruibili
 
 _Se abbiamo imparato a usufruire di infrastrutture, piattaforme e software come servizi, perché continuiamo a considerare tanti servizi come risultati isolati?_

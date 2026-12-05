@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # A omissão dos bons
 
 _Não podemos permitir que o medo de nos contaminarmos pelo mundo nos faça abandonar a responsabilidade de transformá-lo._

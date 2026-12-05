@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # ¿Sabes cuánto deberías cobrar o simplemente elegiste un número?
 
 _Poner precio es decidir cuánto capturar de valor hoy, sabiendo que el mercado puede cambiar mañana._

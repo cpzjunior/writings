@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Don't Build Agents, Build Skills Instead. And Organize Them by Domains.
 
 _A proposed architecture for organizing, discovering, and composing Agent Skills in enterprise environments._

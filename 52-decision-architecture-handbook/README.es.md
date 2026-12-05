@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Guía de Arquitectura de Decisión
 
 _Un enfoque estructurado para comprender contextos, establecer objetivos, evaluar riesgos y consecuencias y evolucionar decisiones en diferentes escenarios._

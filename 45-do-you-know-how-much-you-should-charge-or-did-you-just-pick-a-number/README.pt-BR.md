@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Você sabe quanto deveria cobrar ou só escolheu um número?
 
 _Precificar é decidir quanto capturar de valor hoje, sabendo que o mercado pode mudar amanhã._

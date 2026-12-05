@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # The Anti-Mage: A Literary Project
 
 _Who watches over those who have the power to govern an entire society, and what happens when someone is given enough power to judge them without suffering consequences?_

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Las empresas no son clubes de fútbol, pero quizá sea útil pensarlas de esa manera
 
 _En un país que respira fútbol, quizá mirar a las empresas como clubes nos ayude a ver la cultura, la estrategia, el talento, la formación y la gestión desde otro ángulo._

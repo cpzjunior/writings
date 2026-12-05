@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # L'intelligenza artificiale può rendere agile il waterfall?
 
 _Se l'IA rende il codice più economico da produrre, può anche ridurre il costo che storicamente separa waterfall e Agile?_

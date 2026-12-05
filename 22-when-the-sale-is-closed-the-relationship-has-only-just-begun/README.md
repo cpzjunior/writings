@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # When the Sale Is Closed, the Relationship Has Only Just Begun
 
 _Why understanding what you sell, aligning expectations, and staying close to the customer after closing are just as important as closing the deal._

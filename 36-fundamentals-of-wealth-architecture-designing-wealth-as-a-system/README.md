@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Fundamentals of Wealth Architecture: Designing Wealth as a System
 
 _A solution architecture perspective on requirements, components, risk, security, redundancy, and wealth resilience_
