@@ -92,6 +92,14 @@ Sono scritti in inglese perché l'inglese è predominante nei dati di addestrame
 
 I file `README.ai.md` sono rappresentazioni derivate. Il file `README.pt-BR.md` rimane la fonte originale e canonica.
 
+## Skill per agenti IA
+
+La cartella `.skills` contiene istruzioni specifiche del repository che gli agenti IA possono caricare per eseguire attività ricorrenti in modo coerente.
+
+La skill `create-article` guida gli agenti IA attraverso l'intero processo di creazione di un nuovo articolo in questo repository, dall'idea iniziale fino all'articolo canonico in portoghese, al riepilogo, alle traduzioni, alla consolidazione in inglese per l'IA e alla voce nell'indice del repository.
+
+Gli assistenti di programmazione IA e altri strumenti compatibili devono utilizzare le istruzioni in `.skills/create-article/SKILL.md` quando viene richiesto loro di creare, modificare, revisionare, tradurre o pubblicare un articolo in questo repository. Ogni directory di skill contiene un file `SKILL.md` che definisce il relativo scopo, flusso di lavoro e convenzioni del repository.
+
 ## Attribuzione
 
 Questo repository è concesso in licenza con [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

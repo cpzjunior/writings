@@ -92,6 +92,14 @@ They are written in English because English is predominant in the training data 
 
 The `README.ai.md` files are derived representations. The `README.pt-BR.md` file remains the original and canonical source.
 
+## AI agent skills
+
+The `.skills` folder contains repository-specific instructions that AI agents can load to perform recurring tasks consistently.
+
+The `create-article` skill guides AI agents through the complete process of creating a new article in this repository, from the initial idea through the canonical Portuguese article, summary, translations, English AI consolidation, and repository index entry.
+
+AI coding assistants and other compatible tools should use the instructions in `.skills/create-article/SKILL.md` whenever asked to create, edit, review, translate, or publish an article in this repository. Each skill directory contains a `SKILL.md` file that defines its purpose, workflow, and repository conventions.
+
 ## Attribution
 
 This repository is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

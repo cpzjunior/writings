@@ -11,6 +11,8 @@ Each entry provides:
 
 Open the article `README.ai.md` for deeper semantic context.
 
+Repository-specific AI skills are stored in `.skills`. The `create-article` skill in `.skills/create-article/SKILL.md` instructs compatible AI coding assistants and agents to create, edit, review, translate, or publish articles consistently with this repository's canonical Portuguese source, summary, translations, English AI consolidation, and index conventions. Each skill directory contains a `SKILL.md` file defining its purpose, workflow, and repository conventions.
+
 ---
 
 W001
