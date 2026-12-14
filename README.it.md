@@ -69,6 +69,7 @@ Una raccolta dei miei scritti su tecnologia, ingegneria del software, architettu
 60. [Siamo pronti per la nuova realtà della cybersicurezza?](./60-are-we-prepared-for-the-new-reality-of-cybersecurity/README.it.md)
 61. [L'omissione delle persone perbene](./61-the-omission-of-the-good/README.it.md)
 62. [Non creare agenti, crea Skills. E organizzale per domini.](./62-dont-build-agents-build-skills-instead-and-organize-them-by-domains/README.it.md)
+63. [Ho testato l'ipotesi del Global Consciousness Project con 30 anni di Mega-Sena](./63-i-tested-the-global-consciousness-project-hypothesis-using-30-years-of-mega-sena-data/README.it.md)
 
 ## Lingue
 
