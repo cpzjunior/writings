@@ -69,6 +69,7 @@ A collection of my writings on technology, software engineering, software archit
 60. [Are We Prepared for the New Reality of Cybersecurity?](./60-are-we-prepared-for-the-new-reality-of-cybersecurity/README.md)
 61. [The Omission of the Good](./61-the-omission-of-the-good/README.md)
 62. [Don't Build Agents, Build Skills Instead. And Organize Them by Domains.](./62-dont-build-agents-build-skills-instead-and-organize-them-by-domains/README.md)
+63. [I Tested the Global Consciousness Project Hypothesis Using 30 Years of Mega-Sena Data](./63-i-tested-the-global-consciousness-project-hypothesis-using-30-years-of-mega-sena-data/README.md)
 
 ## Languages
 
