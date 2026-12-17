@@ -75,6 +75,8 @@ A collection of my writings on technology, software engineering, software archit
 
 Articles are originally written in Brazilian Portuguese on [Substack](https://cpzjunior.substack.com/archive).
 
+Articles are also posted on [Medium](https://medium.com/@cpzjunior) and [GitHub Pages](https://cpzjunior.github.io/).
+
 * `README.pt-BR.md` — original and canonical version
 * `README.md` — English translation
 * `README.es.md` — Spanish translation
