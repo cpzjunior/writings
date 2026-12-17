@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Ho testato l'ipotesi del Global Consciousness Project con 30 anni di Mega-Sena
 
 *La coscienza collettiva lascia tracce nel caso? Cosa possono rivelare tre decenni di estrazioni su una delle ipotesi più intriganti della scienza eterodossa.*

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # I Tested the Global Consciousness Project Hypothesis Using 30 Years of Mega-Sena Data
 
 *Does collective consciousness leave traces in randomness? What can three decades of lottery draws reveal about one of the most intriguing hypotheses in heterodox science?*

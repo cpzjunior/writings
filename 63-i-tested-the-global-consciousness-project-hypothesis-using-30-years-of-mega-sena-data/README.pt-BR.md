@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Testei a hipótese do Global Consciousness Project com 30 anos de Mega-Sena
 
 _A consciência coletiva deixa rastros no acaso? O que três décadas de sorteios podem revelar sobre uma das hipóteses mais intrigantes da ciência heterodoxa._

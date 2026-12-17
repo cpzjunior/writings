@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Probé la hipótesis del Global Consciousness Project con 30 años de Mega-Sena
 
 _¿La conciencia colectiva deja huellas en el azar? Lo que tres décadas de sorteos pueden revelar sobre una de las hipótesis más intrigantes de la ciencia heterodoxa._
