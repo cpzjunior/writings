@@ -5,6 +5,8 @@
 
 Una colección de mis escritos sobre tecnología, ingeniería de software, arquitectura de software, inteligencia artificial y otros temas que considero que vale la pena explorar.
 
+Busca en los escritos por título, subtítulo o resumen en [cpzjunior.github.io/es/escritos](https://cpzjunior.github.io/es/escritos/).
+
 ## Índice
 
 1. [Consejos que le daría a mi yo de hace 20 años](./01-advice-i-would-give-my-20-years-younger-self/README.es.md)

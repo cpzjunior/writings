@@ -5,6 +5,8 @@
 
 A collection of my writings on technology, software engineering, software architecture, artificial intelligence, and other subjects I find worth exploring.
 
+Search the writings by title, subtitle, or summary at [cpzjunior.github.io/writings](https://cpzjunior.github.io/writings/).
+
 ## Index
 
 1. [Advice I Would Give My 20-Years-Younger Self](./01-advice-i-would-give-my-20-years-younger-self/README.md)
